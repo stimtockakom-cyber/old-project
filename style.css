@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #1b2838;
+    color: #c7d5e0;
+}
+
+header {
+    background: #171a21;
+    padding: 15px 40px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #66c0f4;
+}
+
+.container {
+    padding: 40px;
+}
+
+.games {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.game-card {
+    width: 300px;
+    background: #2a475e;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.game-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.game-card p {
+    padding: 15px;
+    font-size: 18px;
+}
+
+.game-card:hover {
+    transform: scale(1.05);
+}
+
+.game-page {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+}
+
+.left {
+    width: 60%;
+}
+
+.left img.main {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.screens {
+    display: flex;
+    gap: 10px;
+}
+
+.screens img {
+    width: 32%;
+    border-radius: 4px;
+}
+
+.right {
+    width: 35%;
+}
+
+.install-btn {
+    margin-top: 20px;
+    padding: 15px;
+    width: 100%;
+    background: #5cdb5c;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.download-options {
+    display: none;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.download-box {
+    width: 120px;
+    text-align: center;
+    background: #2a475e;
+    padding: 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.download-box img {
+    width: 80px;
+    height: 80px;
+}
+
+.download-box p {
+    margin-top: 5px;
+    color: #66c0f4;
+}
+
+.download-box:hover {
+    transform: scale(1.05);
+    background: #66c0f4;
+}
+
+.download-box:hover p {
+    color: black;
+}

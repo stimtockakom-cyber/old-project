@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сторінка гри</title>
+<link rel="stylesheet" href="style.css">
+<script>
+function showDownload() {
+    document.getElementById("download-options").style.display = "flex";
+}
+</script>
+</head>
+<body>
+
+<header>
+    <div class="logo">STEAM STYLE</div>
+</header>
+
+<div class="game-page">
+
+    <h1>Назва гри</h1>
+
+    <div class="description">
+        <h2>Опис</h2>
+        <p>Тут буде опис гри. Ти можеш написати що завгодно.</p>
+    </div>
+
+    <div class="screens">
+        <h2>Скріншоти</h2>
+        <div class="screenshots">
+            <img src="assets/screenshots/screen1.jpg">
+            <img src="assets/screenshots/screen2.jpg">
+            <img src="assets/screenshots/screen3.jpg">
+        </div>
+    </div>
+
+    <button class="download-btn" onclick="showDownload()">СКАЧАТИ</button>
+
+    <div class="download-options" id="download-options">
+        <div class="download-card">
+            <div class="mini-box"></div>
+            <p>Windows</p>
+        </div>
+
+        <div class="download-card">
+            <div class="mini-box"></div>
+            <p>Linux</p>
+        </div>
+
+        <div class="download-card">
+            <div class="mini-box"></div>
+            <p>MacOS</p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
